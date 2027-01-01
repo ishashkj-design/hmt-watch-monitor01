@@ -53,13 +53,13 @@ targets:
     name: "HMT Kohinoor Quartz B Maroon Sunray"
     product_id: 994
     url: "https://hmtwatches.in/product_overview?id=eyJpdiI6ImdWRVgyeDJZTkZVODlyancvQzhDWHc9PSIsInZhbHVlIjoiTklWNUI0eGxWNU1xRXZ2a3o4M2ttQT09IiwibWFjIjoiMzhkN2M0NjQ5NmQ3NjgxNmJjZDExYzY0MmE1OGVhMmQ5OGEwNmYzZGFhYTkzYmJkODVhOTgxNGNmYzhjZmZkNyIsInRhZyI6IiJ9"
-    enabled: true
+    enabled: false
     rule: auto
   - id: sangam_mgss_06_turquoise_blue
     name: "HMT Sangam MGSS 06 Turquoise Blue"
     product_id: 1206
     url: "https://www.hmtwatches.in/product_overview?id=eyJpdiI6Im5TL3hxL1ZBT05WQ21RV3dhWTlRSEE9PSIsInZhbHVlIjoicnNubm9nNXlRa1NRRE16RXZkT2wxZz09IiwibWFjIjoiZmE1M2Q3MWI1ZmEwYzMxZmI4ZDk0Nzg1ZjFiYjU3ODM0OTk4YjNiYjU5NGFiMDEyMjFkMDIzNzdlMWM4MjljZiIsInRhZyI6IiJ9"
-    enabled: true
+    enabled: false
     rule: auto
 
   # Automatic-movement sibling of the Quartz Kohinoor above; also Maroon dial.
