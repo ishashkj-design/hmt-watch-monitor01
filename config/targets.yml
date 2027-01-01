@@ -84,3 +84,9 @@ targets:
     url: "https://www.hmtwatches.in/product-154-hmt-stellar-dass-04-turquoise-blue"
     enabled: true
     rule: auto
+  - id: nass_blue
+    name: "Nass blue"
+    product_id: 808
+    url: "https://www.hmtwatches.in/product-808-hmt-nass-12-blue"
+    enabled: true
+    rule: auto
