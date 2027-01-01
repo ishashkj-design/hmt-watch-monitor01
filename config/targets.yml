@@ -78,3 +78,9 @@ targets:
     url: "https://www.hmtwatches.in/watches"
     enabled: true
     rule: auto
+  - id: stellar_open_heart
+    name: "Stellar open heart"
+    product_id: 154
+    url: "https://www.hmtwatches.in/product-154-hmt-stellar-dass-04-turquoise-blue"
+    enabled: true
+    rule: auto
